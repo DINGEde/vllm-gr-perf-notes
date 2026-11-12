@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "attention_backend": "CUSTOM",
+  "beam": {
+    "execution_mode": "v1",
+    "max_width": 1024,
+    "max_decode_steps": 3,
+    "graph_enabled": true,
+    "worker_decision": true,
+    "online_batch_sizes": [
+      1,
+      2,
+      4
+    ]
+  },
+  "constraint_table": {
+    "enabled": true,
+    "backend": "cuda",
+    "max_top_k": 256,
+    "candidate_width": 256,
+    "path": "/home/david_cwq/DingYi/results/repro-full-8997/catalog.safetensors",
+    "format": "constraint_table_v1",
+    "artifact_digest": "sha256:0b496091b46fd120436e2bb752dd29d74116691ce907cd30c256931311c0ea58",
+    "tokenizer_digest": "sha256:9edbd52b4b76decabed511fb4f8a009cecb73fa83d693e20073a795b59a92010"
+  }
+}
